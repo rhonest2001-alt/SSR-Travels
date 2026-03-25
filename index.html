@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSR Travels | Best Kodaikanal Sightseeing Tours & Village Trips</title>
+
+  <meta
+    name="description"
+    content="Book affordable Kodaikanal sightseeing tours with SSR Travels. Local tours from Rs. 2500 and Village tours from Rs. 3000. Safe cabs, expert local drivers, and trusted service in Kodaikanal."
+  />
+  <meta
+    name="keywords"
+    content="SSR Travels Kodaikanal, Kodaikanal sightseeing, Village Tour Kodaikanal, Pillar Rocks tour, Guna Caves tour, Poombarai tour, Kodaikanal taxi, Kodaikanal cab service"
+  />
+  <meta name="author" content="SSR Travels" />
+  <meta name="theme-color" content="#2d5a27" />
+
+  <meta property="og:title" content="SSR Travels | Kodaikanal Sightseeing Tours" />
+  <meta
+    property="og:description"
+    content="Explore Kodaikanal with trusted local drivers. Affordable sightseeing packages from Rs. 2500."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --primary-green: #2d5a27;
+      --primary-green-dark: #1f421b;
+      --whatsapp-color: #25d366;
+      --text-dark: #1a2e1a;
+      --mist-bg: #f4f8f4;
+      --white: #ffffff;
+      --soft-border: #e9efe9;
+      --soft-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulseWA {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+      }
+      70% {
+        box-shadow: 0 0 0 18px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    /* Header / Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+    }
+
+    .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.logo-container img {
+    width: 65px;      /* increase image size */
+    height: auto;
+}
+
+.logo-text {
+    font-weight: 800;
+    color: var(--primary-green);
+    font-size: 30px;  /* increase text size */
+    line-height: 1.1;
+}
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .nav-links a {
+      color: #444;
+      font-size: 14px;
+      font-weight: 600;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0;
+      height: 2px;
+      background: var(--primary-green);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-green);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      color: var(--primary-green) !important;
+      font-weight: 700 !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .menu-toggle:focus {
+      outline: 2px solid rgba(45, 90, 39, 0.2);
+      outline-offset: 2px;
+    }
+
+    .hamburger {
+      width: 24px;
+      height: 18px;
+      position: relative;
+    }
+
+    .hamburger span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      border-radius: 20px;
+      background: var(--primary-green);
+      transition: 0.3s ease;
+    }
+
+    .hamburger span:nth-child(1) {
+      top: 0;
+    }
+
+    .hamburger span:nth-child(2) {
+      top: 7px;
+    }
+
+    .hamburger span:nth-child(3) {
+      top: 14px;
+    }
+
+    .menu-toggle.active .hamburger span:nth-child(1) {
+      transform: rotate(45deg);
+      top: 7px;
+    }
+
+    .menu-toggle.active .hamburger span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.active .hamburger span:nth-child(3) {
+      transform: rotate(-45deg);
+      top: 7px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--whatsapp-color);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: #128c7e;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: var(--primary-green);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(45, 90, 39, 0.2);
+    }
+
+    .btn-secondary:hover {
+      background: var(--primary-green-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--primary-green);
+      border: 2px solid rgba(45, 90, 39, 0.15);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary-green);
+      transform: translateY(-2px);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 50%, #eef5ee 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      min-height: calc(100vh - 76px);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 40px;
+      padding: 56px 0 120px;
+    }
+
+    .hero-text {
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .mist-heading-wrapper {
+      position: relative;
+      padding: 28px;
+      border-radius: 24px;
+      margin-bottom: 22px;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .mist-heading-wrapper::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("https://images.unsplash.com/photo-1549488311-665e845f94b3?auto=format&fit=crop&w=900");
+      background-size: cover;
+      background-position: center;
+      opacity: 0.16;
+      z-index: -1;
+      border-radius: 24px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 8px 14px;
+      background: rgba(45, 90, 39, 0.08);
+      color: var(--primary-green);
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: 999px;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      line-height: 1.08;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-text h1 span {
+      color: var(--primary-green);
+      border-bottom: 4px solid var(--primary-green);
+    }
+
+    .hero-text p {
+      font-size: clamp(1rem, 2vw, 1.1rem);
+      color: #555;
+      max-width: 620px;
+      margin: 22px 0 24px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .hero-highlights span {
+      font-weight: 600;
+      color: var(--primary-green);
+      background: rgba(45, 90, 39, 0.06);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-image {
+      animation: fadeInUp 1s ease-out;
+    }
+
+    .hero-image-card {
+      position: relative;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 18px 18px 50px rgba(0, 0, 0, 0.12);
+      background: #fff;
+    }
+
+    .hero-image-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 480px;
+      object-fit: cover;
+    }
+
+    .hero-image-tag {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text-dark);
+      padding: 14px 16px;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* Contact Floating Info */
+    .floating-bar {
+      position: absolute;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%);
+      width: min(1150px, 92%);
+      background: #fff;
+      border: 1px solid #edf1ed;
+      box-shadow: 0 16px 45px rgba(0, 0, 0, 0.08);
+      border-radius: 28px;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      animation: fadeInUp 1.2s ease-out;
+    }
+
+    .bar-item {
+      padding: 8px 14px;
+      border-right: 1px solid #edf1ed;
+    }
+
+    .bar-item:last-child {
+      border-right: none;
+    }
+
+    .bar-item h4 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #8a8a8a;
+      margin-bottom: 6px;
+    }
+
+    .bar-item p {
+      font-weight: 700;
+      color: var(--text-dark);
+      font-size: 15px;
+    }
+
+    .bar-action {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Sections */
+    section {
+      scroll-margin-top: 90px;
+    }
+
+    .section-padding {
+      padding: 90px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      color: var(--text-dark);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .section-subtitle {
+      color: #6f6f6f;
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 15px;
+    }
+
+    /* Packages */
+    .packages-section {
+      background: var(--mist-bg);
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .package-card {
+      background: #fff;
+      border: 2px solid #eef2ee;
+      border-radius: 26px;
+      padding: 32px;
+      text-align: left;
+      transition: all 0.35s ease;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.03);
+    }
+
+    .package-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(45, 90, 39, 0.2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .package-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .package-card h3 {
+      font-size: 26px;
+      color: var(--primary-green);
+    }
+
+    .package-badge {
+      background: rgba(45, 90, 39, 0.08);
+      color: var(--primary-green);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+    }
+
+    .package-price {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .package-note {
+      color: #7b7b7b;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .package-list {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+
+    .package-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #555;
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    .package-list li::before {
+      content: "📍";
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Why choose */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 8px;
+    }
+
+    .why-card {
+      background: #fff;
+      border: 1px solid var(--soft-border);
+      border-radius: 22px;
+      padding: 28px 22px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+      text-align: center;
+    }
+
+    .why-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 14px;
+      background: rgba(45, 90, 39, 0.08);
+      font-size: 24px;
+    }
+
+    .why-card h4 {
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .why-card p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    /* About */
+    .about-section {
+      border-top: 1px solid #eef1ee;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .about-image img {
+      border-radius: 26px;
+      box-shadow: var(--soft-shadow);
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .about-content .section-title,
+    .about-content .section-subtitle {
+      text-align: left;
+      margin-left: 0;
+    }
+
+    .about-content .section-subtitle {
+      margin-bottom: 0;
+    }
+
+    .about-text {
+      color: #666;
+      margin-top: 18px;
+      margin-bottom: 18px;
+      font-size: 15px;
+    }
+
+    .about-list {
+      list-style: none;
+      margin: 18px 0 26px;
+    }
+
+    .about-list li {
+      margin-bottom: 12px;
+      color: var(--primary-green);
+      font-weight: 600;
+    }
+
+    /* Spots */
+    .spots-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .spot-card {
+      border-radius: 24px;
+      overflow: hidden;
+      position: relative;
+      height: 360px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.06);
+    }
+
+    .spot-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .spot-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .spot-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 24px;
+      color: #fff;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
+    }
+
+    .spot-overlay h4 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .spot-overlay p {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(135deg, #edf5ed, #f8fbf8);
+    }
+
+    .cta-card {
+      background: #fff;
+      border-radius: 28px;
+      padding: 36px;
+      box-shadow: var(--soft-shadow);
+      text-align: center;
+      border: 1px solid #edf2ed;
+    }
+
+    .cta-card h3 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+
+    .cta-card p {
+      color: #666;
+      margin-bottom: 24px;
+      max-width: 720px;
+      margin-inline: auto;
+    }
+
+    .cta-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--text-dark);
+      color: #cfd7cf;
+      padding: 60px 0 26px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .footer-logo {
+      color: #fff;
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .footer-text {
+      max-width: 500px;
+      color: #b9c3b9;
+      font-size: 14px;
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .footer-contact a,
+    .footer-contact p {
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .copyright {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13px;
+      text-align: center;
+      color: #a8b3a8;
+    }
+
+    /* Floating Buttons */
+    .floating-actions {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 1200;
+    }
+
+    .fab {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 24px;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+      transition: transform 0.3s ease;
+    }
+
+    .fab:hover {
+      transform: translateY(-3px);
+    }
+
+    .fab-wa {
+      background: var(--whatsapp-color);
+      animation: pulseWA 2s infinite;
+    }
+
+    .fab-call {
+      background: var(--primary-green);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+    .logo-container img {
+        width: 50px;
+    }
+
+    .logo-text {
+        font-size: 22px;
+    }
+}
+    @media (max-width: 1100px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 46px 0 36px;
+      }
+
+      .hero-text {
+        text-align: center;
+      }
+
+      .hero-text p {
+        margin-inline: auto;
+      }
+
+      .hero-actions,
+      .hero-highlights {
+        justify-content: center;
+      }
+
+      .hero-image {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+
+      .hero-image-card img {
+        min-height: 340px;
+      }
+
+      .floating-bar {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: 22px;
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .bar-item:nth-child(2) {
+        border-right: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .packages-grid,
+      .about-grid,
+      .spots-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+      }
+
+      .about-content .section-title,
+      .about-content .section-subtitle {
+        text-align: center;
+      }
+
+      .about-content {
+        text-align: center;
+      }
+
+      .footer-contact {
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        min-height: 72px;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        border-top: 1px solid #edf1ed;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 4%;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links a {
+        width: 100%;
+        padding: 14px 0;
+        border-bottom: 1px solid #f1f3f1;
+      }
+
+      .nav-links a:last-child {
+        border-bottom: none;
+      }
+
+      .logo-text {
+        font-size: 18px;
+      }
+
+      .hero-inner {
+        padding: 34px 0 26px;
+        gap: 24px;
+      }
+
+      .mist-heading-wrapper {
+        padding: 20px;
+      }
+
+      .hero-image {
+        display: none;
+      }
+
+      .floating-bar {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
+
+      .bar-item {
+        border-right: none;
+        border-bottom: 1px solid #edf1ed;
+        padding: 8px 6px 12px;
+      }
+
+      .bar-item:last-child {
+        border-bottom: none;
+      }
+
+      .section-padding {
+        padding: 70px 0;
+      }
+
+      .package-card,
+      .cta-card {
+        padding: 24px;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .spot-card {
+        height: 300px;
+      }
+
+      .footer-grid {
+        gap: 20px;
+      }
+
+      .footer-contact {
+        align-items: flex-start;
+      }
+
+      .floating-actions {
+        right: 14px;
+        bottom: 14px;
+      }
+
+      .fab {
+        width: 54px;
+        height: 54px;
+        font-size: 22px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: min(1200px, 94%);
+      }
+
+      .hero-highlights span {
+        font-size: 13px;
+        padding: 9px 12px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .package-price {
+        font-size: 30px;
+      }
+
+      .spot-card {
+        height: 260px;
+      }
+
+      .cta-actions {
+        flex-direction: column;
+      }
+
+      .cta-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo-container" aria-label="SSR Travels Home">
+          <img src="cab logo.png" alt="SSR Travels Logo" />
+          <div class="logo-text">SSR TRAVELS</div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="active">Home</a>
+          <a href="#packages">Tour Packages</a>
+          <a href="#why-choose">Why Choose Us</a>
+          <a href="#about">About Us</a>
+          <a href="#spots">Destinations</a>
+          <a href="javascript:void(0)" class="nav-cta" onclick="contactWA('General Inquiry')">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="mist-heading-wrapper">
+            <div class="hero-badge">Trusted Kodaikanal Sightseeing Partner</div>
+            <h1>Explore the Mist of <span>Kodaikanal</span></h1>
+          </div>
+
+          <p>
+            SSR Travels offers safe, comfortable, and affordable sightseeing experiences in
+            Kodaikanal. Discover the Princess of Hill Stations with expert local drivers who know
+            every scenic route and hidden gem.
+          </p>
+
+          <div class="hero-highlights">
+            <span>✓ Clean Vehicles</span>
+            <span>✓ Local Expert Drivers</span>
+            <span>✓ Affordable Packages</span>
+            <span>✓ Family Friendly Tours</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="javascript:void(0)" onclick="contactWA('Booking Request')" class="btn btn-primary">
+              Book on WhatsApp
+            </a>
+            <a href="tel:+916384970607" class="btn btn-secondary">Call Now</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="hero-image-card">
+            <img src="pine forest.jpg" alt="Kodaikanal sightseeing with SSR Travels" />
+            <div class="hero-image-tag">Local Tours from Rs. 2500 • Trusted Service</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="floating-bar">
+        <div class="bar-item">
+          <h4>Location</h4>
+          <p>Kodaikanal, Tamil Nadu</p>
+        </div>
+        <div class="bar-item">
+          <h4>Packages</h4>
+          <p>Starting from Rs. 2000</p>
+        </div>
+        <div class="bar-item">
+          <h4>Phone</h4>
+          <p>+91 63800 84477</p>
+        </div>
+        <div class="bar-action">
+          <a href="javascript:void(0)" onclick="contactWA('Booking Request')" class="btn btn-primary">
+            Book Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="section-padding packages-section" id="packages">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Our Sightseeing Packages</h2>
+        <p class="section-subtitle">
+          Choose the perfect Kodaikanal tour package for your family, friends, or couple trip.
+        </p>
+      </div>
+
+      <div class="packages-grid">
+        <div class="package-card">
+          <div class="package-top">
+            <h3>Local Tour</h3>
+            <span class="package-badge">Most Popular</span>
+          </div>
+          <div class="package-price">Rs. 2500</div>
+          <div class="package-note">Perfect for classic Kodaikanal sightseeing.</div>
+
+          <ul class="package-list">
+            <li>Coaker's Walk</li>
+            <li>Pillar Rocks & Guna Caves</li>
+            <li>Pine Forest & Moir Point</li>
+            <li>Upper Lake View</li>          
+          </ul>
+
+          <a
+            href="javascript:void(0)"
+            onclick="contactWA('Local Tour (Rs. 2500)')"
+            class="btn btn-primary btn-full"
+          >
+            Book Local Tour
+          </a>
+        </div>
+
+        <div class="package-card">
+          <div class="package-top">
+            <h3>Village Tour</h3>
+            <span class="package-badge">Nature Escape</span>
+          </div>
+          <div class="package-price">Rs. 3000</div>
+          <div class="package-note">Best for village views and peaceful nature spots.</div>
+
+          <ul class="package-list">
+            <li>Poombarai Village View</li>
+            <li>Mannavanur Lake Safari</li>
+            <li>Sheep Farm & Valley View</li>
+            <li>Mahalakshmi Temple</li>
+          </ul>
+
+          <a
+            href="javascript:void(0)"
+            onclick="contactWA('Village Tour (Rs. 3000)')"
+            class="btn btn-primary btn-full"
+          >
+            Book Village Tour
+          </a>
+        </div>
+
+        <div class="package-card">
+          <div class="package-top">
+            <h3>City Tour</h3>
+            <span class="package-badge">Feel Like a Local</span>
+          </div>
+          <div class="package-price">Rs. 2000</div>
+          <div class="package-note">Best for City views and Feel Like a Local.</div>
+
+          <ul class="package-list">
+            <li>Kodaikanal City View</li>
+            <li>Beautiful Silver Falls</li>
+            <li>Kurunji Aandavar Temple View</li>
+            <li>Chettiar Park</li>
+            <li>Kodaikanal Lake & Bryant Park</li>
+          </ul>
+
+          <a
+            href="javascript:void(0)"
+            onclick="contactWA('City Tour (Rs. 2500)')"
+            class="btn btn-primary btn-full"
+          >
+            Book City Tour
+          </a>
+        </div>
+
+        <div class="package-card">
+          <div class="package-top">
+            <h3>Trekking Tour</h3>
+            <span class="package-badge">Feel the Adventure</span>
+          </div>
+          <div class="package-price">Rs. 2000</div>
+          <div class="package-note">Best for trekking enthusiasts and nature lovers.</div>
+
+          <ul class="package-list">
+            <li>Vattakanal Falls</li>
+            <li>Dolphin's Nose</li>
+            <li>500 Years Old Tree</li>
+            <li>Lion's Cave</li>
+            <li>La Saleth Church</li>
+          </ul>
+
+          <a
+            href="javascript:void(0)"
+            onclick="contactWA('Trekking Tour (Rs. 2000)')"
+            class="btn btn-primary btn-full"
+          >
+            Book Trekking Tour
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section-padding" id="why-choose">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Why Choose SSR Travels?</h2>
+        <p class="section-subtitle">
+          We focus on comfort, safety, and local expertise so your Kodaikanal trip becomes a
+          memorable experience.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🚕</div>
+          <h4>Clean & Comfortable Cabs</h4>
+          <p>Well-maintained vehicles for a smooth and pleasant sightseeing journey.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🧭</div>
+          <h4>Local Expert Drivers</h4>
+          <p>Experienced local drivers who know the best routes, views, and hidden gems.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">💬</div>
+          <h4>Quick Support</h4>
+          <p>Easy booking through WhatsApp with friendly support for every customer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section-padding about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="my-cab-1.png" alt="SSR Travels cab service in Kodaikanal" />
+        </div>
+
+        <div class="about-content">
+          <h2 class="section-title">Your Trusted Travel Partner in Kodaikanal</h2>
+          <p class="section-subtitle">
+            Safe rides, beautiful views, and memorable hill station experiences.
+          </p>
+
+          <p class="about-text">
+            At SSR Travels, we believe your journey should be as comfortable as the destination is
+            beautiful. Based in the heart of Kodaikanal, we provide reliable sightseeing tours with
+            friendly and knowledgeable local drivers.
+          </p>
+
+          <p class="about-text">
+            Whether you want a peaceful village retreat or a fun local sightseeing adventure, we
+            make sure you enjoy every stop without stress.
+          </p>
+
+          <ul class="about-list">
+            <li>★ Well-Maintained & Clean Cabs</li>
+            <li>★ Local Knowledge & Secret Viewpoints</li>
+            <li>★ Friendly Driver Support</li>
+            <li>★ Family & Couple Friendly</li>
+          </ul>
+
+          <a href="javascript:void(0)" onclick="contactWA('About SSR Travels Inquiry')" class="btn btn-secondary">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section class="section-padding" id="spots">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Must-Visit Destinations</h2>
+        <p class="section-subtitle">
+          A glimpse of the beautiful places you can explore with SSR Travels in Kodaikanal.
+        </p>
+      </div>
+
+      <div class="spots-grid">
+        <div class="spot-card">
+          <img src="Pillar Rocks.jpg" alt="Pillar Rocks Kodaikanal" />
+          <div class="spot-overlay">
+            <h4>Pillar Rocks</h4>
+            <p>Majestic giant stone pillars with breathtaking valley views.</p>
+          </div>
+        </div>
+
+        <div class="spot-card">
+          <img src="pine forest.jpg" alt="Pine Forest Kodaikanal" />
+          <div class="spot-overlay">
+            <h4>Pine Forest</h4>
+            <p>Peaceful forest roads and beautiful photo spots in nature.</p>
+          </div>
+        </div>
+
+        <div class="spot-card">
+          <img src="Guna Caves.jpg" alt="Guna Caves Kodaikanal" />
+          <div class="spot-overlay">
+            <h4>Guna Caves</h4>
+            <p>The legendary Devil’s Kitchen, famous for misty scenic views.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-padding cta-section">
+    <div class="container">
+      <div class="cta-card">
+        <h3>Ready to Explore Kodaikanal with SSR Travels?</h3>
+        <p>
+          Book your sightseeing cab today and enjoy a safe, comfortable, and unforgettable journey
+          through Kodaikanal’s most beautiful destinations.
+        </p>
+
+        <div class="cta-actions">
+          <a href="javascript:void(0)" onclick="contactWA('Final Booking Inquiry')" class="btn btn-primary">
+            Book on WhatsApp
+          </a>
+          <a href="tel:+916380084477" class="btn btn-secondary">Call +91 63800 84477</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">SSR TRAVELS</div>
+          <p class="footer-text">
+            Your trusted sightseeing partner in Kodaikanal for local tours, village trips, and
+            memorable travel experiences.
+          </p>
+        </div>
+
+        <div class="footer-contact">
+          <p>📍 Kodaikanal, Tamil Nadu</p>
+          <a href="tel:+916380084477">📞 +91 63800 84477</a>
+          <a href="tel:+917502650928">📞 +91 75026 50928</a>
+          <a href="javascript:void(0)" onclick="contactWA('Footer Inquiry')">💬 WhatsApp Us</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        &copy; 2026 SSR Travels. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-actions">
+    <a
+      href="javascript:void(0)"
+      onclick="contactWA('Quick WhatsApp Booking')"
+      class="fab fab-wa"
+      aria-label="WhatsApp SSR Travels"
+      title="WhatsApp Us"
+    >
+      💬
+    </a>
+
+    <a
+      href="tel:+916380084477"
+      class="fab fab-call"
+      aria-label="Call SSR Travels"
+      title="Call Now"
+    >
+      📞
+    </a>
+  </div>
+
+  <script>
+    const whatsappNumber = "916380084477";
+
+    function contactWA(subject) {
+      const message = `Hi SSR Travels! I'm interested in: *${subject}*. Please share more details.`;
+      const url =
+        "https://api.whatsapp.com/send?phone=" +
+        whatsappNumber +
+        "&text=" +
+        encodeURIComponent(message);
+      window.open(url, "_blank");
+    }
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("show");
+      menuToggle.classList.toggle("active");
+    });
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll(".nav-links a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuToggle.classList.remove("active");
+      });
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll("section[id]");
+    const navAnchors = document.querySelectorAll(".nav-links a[href^='#']");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 120;
+        const sectionHeight = section.offsetHeight;
+        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navAnchors.forEach((link) => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
